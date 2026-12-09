@@ -1,0 +1,29 @@
+node_modules/
+
+# env files hold PostHog config; only the example is committed
+.env
+.env.*
+!.env.example
+
+# built by Cloudflare Pages on deploy; never commit (would embed the PostHog key)
+dist/
+
+# local Claude Code docs and settings
+.claude/
+
+# Local reference implementation and development backups
+/backups/
+/portfolio-desk.html
+/mashudu_patch.py
+/src/App.jsx
+/src/assets/
+/src/components/
+
+# Inactive original portfolio implementation
+/src/hooks/
+/src/styles/book.css
+/src/styles/deck.css
+/src/styles/desk.css
+/src/styles/index.css
+/src/styles/mobile.css
+/src/styles/overlay.css
