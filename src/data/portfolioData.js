@@ -29,6 +29,13 @@ export const projectsData = {
       tagsType: 'green'
     },
     {
+      title: 'Foody',
+      meta: 'Food Analysis · Nutrition & Ingredient Intelligence',
+      body: 'Foody is an intelligent food-analysis platform designed with South African consumers in mind, particularly people living with health conditions who need to avoid certain ingredients or monitor what they eat. It helps users understand food labels by analysing ingredients, identifying potential allergens, evaluating nutritional information and highlighting ingredients that may conflict with their dietary needs. The goal is to make food information more accessible, support informed food choices and help people make healthier decisions that align with their individual dietary requirements.',
+      tags: ['react', 'javascript', 'food analysis', 'nutrition', 'ocr', 'github'],
+      tagsType: 'purple'
+    },
+    {
       title: 'April',
       meta: 'Android Browser Privacy & Security',
       body: 'Developing a privacy-focused Android browser with integrated ad and tracker blocking, designed to provide a cleaner and more secure browsing experience. The project combines a full browser experience with system-wide protection through local VPN-based filtering, with a strong emphasis on user privacy and control.',
